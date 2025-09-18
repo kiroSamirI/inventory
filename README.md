@@ -104,7 +104,7 @@ PHPV=$(php -r 'echo PHP_MAJOR_VERSION.".".PHP_MINOR_VERSION;'); sudo apt-get ins
 ```
 
 ## Postman
-- Import `storage/postman/Sanctum_Token_Tests.postman_collection.json`
+- Import `storage/Inventory.postman_collection.json`
   - Login captures token and calls a protected endpoint automatically.
 
 ## Notes

@@ -1,0 +1,528 @@
+{
+	"info": {
+		"_postman_id": "f485df41-237d-4ea6-bc64-08708a326d1b",
+		"name": "inventory-management-api",
+		"description": "API Documentation for inventory management system",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "7686965"
+	},
+	"item": [
+		{
+			"name": "warehouses",
+			"item": [
+				{
+					"name": "warehouses",
+					"item": [
+						{
+							"name": "inventory-items",
+							"item": [
+								{
+									"name": "[GET] api/warehouses/{id}/inventory",
+									"request": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "Content-Type",
+												"value": "application/json",
+												"type": "text"
+											}
+										],
+										"url": "{{base_url}}/api/warehouses/{id}/inventory"
+									},
+									"response": []
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "[GET] api/warehouses",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": "{{base_url}}/api/warehouses"
+					},
+					"response": []
+				},
+				{
+					"name": "[POST] api/warehouses",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"name sample value\",\n    \"address\": \"address sample value\",\n    \"longitude\": 16,\n    \"latitude\": 92\n}"
+						},
+						"url": "{{base_url}}/api/warehouses"
+					},
+					"response": []
+				},
+				{
+					"name": "[GET] api/warehouses/{warehouse}",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": "{{base_url}}/api/warehouses/{warehouse}"
+					},
+					"response": []
+				},
+				{
+					"name": "[PUT] api/warehouses/{warehouse}",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"name sample value\",\n    \"address\": \"address sample value\",\n    \"longitude\": 94,\n    \"latitude\": 75\n}"
+						},
+						"url": "{{base_url}}/api/warehouses/{warehouse}"
+					},
+					"response": []
+				},
+				{
+					"name": "[DELETE] api/warehouses/{warehouse}",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": "{{base_url}}/api/warehouses/{warehouse}"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "inventory-items",
+			"item": [
+				{
+					"name": "[GET] api/inventory-items",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": "{{base_url}}/api/inventory-items"
+					},
+					"response": []
+				},
+				{
+					"name": "[POST] api/inventory-items",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"name sample value\",\n    \"sku\": \"sku sample value\",\n    \"description\": \"description sample value\",\n    \"price\": 75,\n    \"image\": \"image sample value\"\n}"
+						},
+						"url": "{{base_url}}/api/inventory-items"
+					},
+					"response": []
+				},
+				{
+					"name": "[GET] api/inventory-items/{inventory_item}",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": "{{base_url}}/api/inventory-items/{inventory_item}"
+					},
+					"response": []
+				},
+				{
+					"name": "[PUT] api/inventory-items/{inventory_item}",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"name sample value\",\n    \"sku\": \"sku sample value\",\n    \"description\": \"description sample value\",\n    \"price\": 26,\n    \"image\": \"image sample value\"\n}"
+						},
+						"url": "{{base_url}}/api/inventory-items/{inventory_item}"
+					},
+					"response": []
+				},
+				{
+					"name": "[DELETE] api/inventory-items/{inventory_item}",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": "{{base_url}}/api/inventory-items/{inventory_item}"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "inventory",
+			"item": [
+				{
+					"name": "[GET] api/inventory",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": "{{base_url}}/api/inventory"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "stocks",
+			"item": [
+				{
+					"name": "[GET] api/stocks",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": "{{base_url}}/api/stocks"
+					},
+					"response": []
+				},
+				{
+					"name": "[POST] api/stocks",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"inventory_item_id\": \"inventory_item_id sample value\",\n    \"warehouse_id\": \"warehouse_id sample value\",\n    \"quantity\": \"quantity sample value\"\n}"
+						},
+						"url": "{{base_url}}/api/stocks"
+					},
+					"response": []
+				},
+				{
+					"name": "[GET] api/stocks/{stock}",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": "{{base_url}}/api/stocks/{stock}"
+					},
+					"response": []
+				},
+				{
+					"name": "[PUT] api/stocks/{stock}",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"inventory_item_id\": \"inventory_item_id sample value\",\n    \"warehouse_id\": \"warehouse_id sample value\",\n    \"quantity\": \"quantity sample value\"\n}"
+						},
+						"url": "{{base_url}}/api/stocks/{stock}"
+					},
+					"response": []
+				},
+				{
+					"name": "[DELETE] api/stocks/{stock}",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": "{{base_url}}/api/stocks/{stock}"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "stock-transfers",
+			"item": [
+				{
+					"name": "[POST] api/stock-transfers",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"from_warehouse_id\": \"from_warehouse_id sample value\",\n    \"to_warehouse_id\": \"to_warehouse_id sample value\",\n    \"inventory_item_id\": \"inventory_item_id sample value\",\n    \"quantity\": \"quantity sample value\",\n    \"reason\": \"reason sample value\"\n}"
+						},
+						"url": "{{base_url}}/api/stock-transfers"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "login",
+			"item": [
+				{
+					"name": "[POST] api/login",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test('Status code is 200', function () { pm.response.to.have.status(200); });",
+									"let token = null;",
+									"try {",
+									"  const json = pm.response.json();",
+									"  token = json.token || json.access_token || json.plainTextToken || (json.data && (json.data.token || json.data.access_token || json.data.plainTextToken)) || null;",
+									"} catch (e) { /* ignore parse errors */ }",
+									"if (token) {",
+									"    pm.environment.set(\"token\" , token)",
+									"  pm.collectionVariables.set('token', token);",
+									"}",
+									"pm.test('Token is captured', function () { pm.expect(pm.collectionVariables.get('token')).to.exist; });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\" : \"admin@admin.com\",\n    \"password\" : \"12345678\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/api/login"
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"auth": {
+		"type": "bearer",
+		"bearer": {
+			"token": "Bearer {{token}}"
+		}
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost"
+		},
+		{
+			"key": "token",
+			"value": ""
+		}
+	]
+}
