@@ -15,9 +15,9 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // $this->call([
-        //     UserSeeder::class,
-        // ]);
+        $this->call([
+            UserSeeder::class,
+        ]);
         for ($i = 0; $i < 10; $i++) {
             $warehouse = Warehouse::factory()->create([
                 "name" => "Warehouse " . $i,

@@ -7,6 +7,7 @@ use Illuminate\Foundation\Testing\WithFaker;
 use App\Models\Warehouse;
 use App\Models\User;
 use App\Models\InventoryItem;
+use Illuminate\Http\UploadedFile;
 use Tests\TestCase;
 
 class InventoryItemTest extends TestCase
@@ -24,6 +25,7 @@ class InventoryItemTest extends TestCase
             'description' => 'Test Description',
             'price' => 100,
             'warehouse_id' => $warehouse->id,
+            'image' => UploadedFile::fake()->image('test.jpg'),
         ]);
 
         $response->assertCreated();
@@ -44,11 +46,15 @@ class InventoryItemTest extends TestCase
             'sku' => 'UPDATED-123',
             'description' => 'Updated Description',
             'price' => 200,
+            'image' => UploadedFile::fake()->image('test.jpg'),
         ]);
 
         $response->assertOk();
         $this->assertDatabaseHas('inventory_items', [
             'name' => 'Updated Inventory Item',
+            'sku' => 'UPDATED-123',
+            'description' => 'Updated Description',
+            'price' => 200,
         ]);
     }
 
@@ -90,6 +96,7 @@ class InventoryItemTest extends TestCase
         $response->assertOk();
         $this->assertDatabaseHas('inventory_items', [
             'name' => $inventoryItem->name,
+            'price' => $inventoryItem->price,
         ]);
         $response = $this->getJson('/api/inventory-items?price_range=100,200');
         $response->assertOk();

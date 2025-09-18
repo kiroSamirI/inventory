@@ -36,26 +36,25 @@ class InventoryItemController extends Controller
 
     public function store(InventoryItemRequest $request)
     {
-        $inventoryItem = InventoryItem::create($request->all());
+        $inventoryItem = InventoryItem::create($request->validated());
+        $inventoryItem->addMediaFromRequest('image')->toMediaCollection('images');
         return InventoryItemResource::make($inventoryItem);
     }
 
-    public function show($id)
+    public function show(InventoryItem $inventoryItem)
     {
-        $inventoryItem = InventoryItem::find($id);
         return InventoryItemResource::make($inventoryItem);
     }
 
     public function update(InventoryItemRequest $request, $id)
     {
-        $inventoryItem = InventoryItem::find($id);
-        $inventoryItem->update($request->all());
+        $inventoryItem = InventoryItem::findorfail($id);
+        $inventoryItem->update($request->validated());
         return InventoryItemResource::make($inventoryItem);
     }
 
-    public function destroy($id)
+    public function destroy(InventoryItem $inventoryItem)
     {
-        $inventoryItem = InventoryItem::find($id);
         $inventoryItem->delete();
         return InventoryItemResource::make($inventoryItem);
     }

@@ -16,7 +16,7 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::apiResource('stocks', StockController::class);
 
     Route::post('stock-transfers', [StockTransferController::class, 'store']);
-    Route::get('warehouses/{id}/inventory', [WarehouseController::class, 'inventory']);
+    Route::get('warehouses/{warehouse}/inventory', [WarehouseController::class, 'inventory']);
 });
 
 Route::post('login', [AuthController::class, 'login']);

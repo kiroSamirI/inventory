@@ -94,6 +94,7 @@ Response uses `InventoryItemResource` and includes aggregated `quantity` when li
 ```bash
 php artisan test
 ```
+
 - Filter:
 ```bash
 php artisan test --filter=StockTransferFeatureTest
@@ -102,6 +103,7 @@ php artisan test --filter=StockTransferFeatureTest
 ```bash
 PHPV=$(php -r 'echo PHP_MAJOR_VERSION.".".PHP_MINOR_VERSION;'); sudo apt-get install -y php${PHPV}-sqlite3
 ```
+- Current test coverage: Total: 98.5%
 
 ## Postman
 - Import `storage/Inventory.postman_collection.json`

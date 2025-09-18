@@ -21,6 +21,7 @@ class InventoryItemResource extends JsonResource
             'description' => $this->description,
             'price' => $this->when(isset($this->price), (float) $this->price),
             'quantity' => $this->when(isset($this->total_quantity), (int) $this->total_quantity),
+            'image' => $this->getFirstMediaUrl('images'),
         ];
     }
 }

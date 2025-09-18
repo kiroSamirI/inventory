@@ -17,7 +17,7 @@ class StockController extends Controller
 
     public function index(Request $request)
     {
-        $stocks = Stock::all();
+        $stocks = Stock::paginate(10);
         return StockResource::collection($stocks);
     }
 
